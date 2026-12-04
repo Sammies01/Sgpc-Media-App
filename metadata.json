@@ -1,0 +1,6 @@
+{
+  "name": "Grace Sanctuary",
+  "description": "Church sermon streaming and mobile offline download archive for members to listen, watch, upload, and save weekly messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
